@@ -1,0 +1,7 @@
+{
+  "id": "unencrypted-unread-counts",
+  "name": "Unencrypted Unread Counts",
+  "description": "Fixes missing unread badges in unencrypted rooms when the account syncs over sliding sync. Sliding-sync homeservers report zero notification counts for every room, and the SDK only recomputes unread counts client-side for encrypted rooms, so new messages in unencrypted rooms never raise a badge. This patch maintains the main-timeline unread and highlight counts for joined, unencrypted rooms itself, based on your real read receipt and push rules. Encrypted rooms, spaces, thread counts and rooms you marked unread manually are left untouched.",
+  "version": "1.0.0",
+  "main": "index.js"
+}
